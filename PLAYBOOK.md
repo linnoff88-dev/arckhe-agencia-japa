@@ -1,6 +1,6 @@
-# PLAYBOOK — construir o INEMA Traffic AI do zero
+# PLAYBOOK — construir o ARCKHÉ AI Traffic AI do zero
 
-[README](README.md) · [Guia](https://inematds.github.io/agencia-japa/guia/) · [Simulação](SIMULACAO.md) · [Tornar real](TORNAR-REAL.md)
+[README](README.md) · [Guia](https://linnoff88-dev.github.io/arckhe-agencia-japa/guia/) · [Simulação](SIMULACAO.md) · [Tornar real](TORNAR-REAL.md)
 
 ## 1. O que você vai construir
 
@@ -31,7 +31,7 @@ Testado em Linux (aarch64) com Python 3.12 e numa VPS Ubuntu com Docker, em 14/1
 
 Quem faz cada passo: 🧠 você · ⚙️ script · 🤖 Claude Code ou Codex.
 
-O texto do pedido original e o plano completo estão em `PROMPT_INEMA_TRAFFIC_AI.md` e em `PLANO.md`. Os prompts
+O texto do pedido original e o plano completo estão em `PROMPT_ARCKHE_TRAFFIC_AI.md` e em `PLANO.md`. Os prompts
 abaixo mandam o agente ler o `PLANO.md`, então copie-o para a sua pasta no passo 1.
 
 ## 3. A árvore final
@@ -71,7 +71,7 @@ Objetivo: uma pasta com git e o plano que os agentes vão seguir.
 
 ```bash
 mkdir -p ~/projetos/agencia-japa && cd ~/projetos/agencia-japa && git init
-cp <caminho>/PLANO.md .      # baixe do repositório inematds/agencia-japa
+cp <caminho>/PLANO.md .      # baixe do repositório linnoff88-dev/agencia-japa
 ```
 
 Conferência: `test -f PLANO.md && echo ok` → `ok`

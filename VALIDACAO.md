@@ -14,7 +14,7 @@ Tudo abaixo foi provado **contra o simulador**, não contra Meta/Google reais. O
 | 30 dias, 2 clientes, duas execuções | `python3 -m trafego e2e --dias 30 --cenarios nenhum --semente 42` | `operacoes=11 confirmada=11 violacoes_de_limite=0 duplicadas=0 hash=9dbaf4ff305597ed` (igual nas duas) |
 | Conteúdo com fonte | `python3 -m trafego onboarding --cliente SIM-A` | `fatos_sem_fonte=0` (31 fatos, 34 hipóteses marcadas) |
 
-## Na VPS7 (`https://japa.inema.club`)
+## Na VPS7 (`https://japa.arckhe`)
 
 | # | Prova | Saída |
 |---|---|---|

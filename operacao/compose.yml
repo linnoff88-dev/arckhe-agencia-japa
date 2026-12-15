@@ -1,4 +1,4 @@
-# INEMA Traffic AI — modo SIMULADO. Rodar em /opt/agencia-japa:  docker compose -p agencia-japa -f operacao/compose.yml up -d
+# ARCKHÉ AI Traffic AI — modo SIMULADO. Rodar em /opt/agencia-japa:  docker compose -p agencia-japa -f operacao/compose.yml up -d
 # Só o painel publica porta, e só em 127.0.0.1. O núcleo e o simulador ficam numa rede SEM saída para a internet.
 name: agencia-japa
 

@@ -1,16 +1,17 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
+<link rel="icon" href="/capa/favicon.ico" type="image/x-icon">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>INEMA Traffic AI — Meta and Google ads with a brake on your money</title>
+<title>ARCKHÉ AI Traffic AI — Meta and Google ads with a brake on your money</title>
 <meta name="description" content="Set up a paid ads agency where the AI proposes and you approve: limits you sign off on, approval on a dashboard, and a stop button. Free test in simulation mode.">
-<meta property="og:title" content="INEMA Traffic AI: the AI proposes, you approve, the brake protects your money">
-<meta property="og:description" content="An ad agency for Meta and Google with a brake on your money. Free at inema.club.">
-<meta property="og:image" content="https://inematds.github.io/agencia-japa/guia/assets/banner-en.jpg">
-<link rel="alternate" hreflang="pt-BR" href="https://inematds.github.io/agencia-japa/guia/">
-<link rel="alternate" hreflang="en" href="https://inematds.github.io/agencia-japa/guia/en/">
-<link rel="alternate" hreflang="es" href="https://inematds.github.io/agencia-japa/guia/es/">
+<meta property="og:title" content="ARCKHÉ AI Traffic AI: the AI proposes, you approve, the brake protects your money">
+<meta property="og:description" content="An ad agency for Meta and Google with a brake on your money. Free at arckhe.">
+<meta property="og:image" content="https://linnoff88-dev.github.io/arckhe-agencia-japa/guia/assets/banner-en.jpg">
+<link rel="alternate" hreflang="pt-BR" href="https://linnoff88-dev.github.io/arckhe-agencia-japa/guia/">
+<link rel="alternate" hreflang="en" href="https://linnoff88-dev.github.io/arckhe-agencia-japa/guia/en/">
+<link rel="alternate" hreflang="es" href="https://linnoff88-dev.github.io/arckhe-agencia-japa/guia/es/">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Sora:wght@600;800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
@@ -18,18 +19,18 @@
   :root{
     --bg:#0c0c10; --bg2:#14141b; --card:#16161e; --line:#272730; --dash:#4b4b5a;
     --txt:#e9e9ee; --mut:#9a9aa6;
-    --fill:#FACC15; --tinta:#1a1206; --amb-t:#FACC15; --amb:#FACC15;
-    --link:#FACC15; --foco:#FACC15; --dica:#16161e; --dica-b:#FACC15;
-    --sky:#38bdf8; --pro:#cbd5e1; --azul:#3B9EFF;
-    --bad:#F0918A; --badbg:#2a1214; --ok:#7CE0C6;
+    --fill:#6C67BD; --tinta:#0a0a14; --amb-t:#6C67BD; --amb:#6C67BD;
+    --link:#6C67BD; --foco:#6C67BD; --dica:#16161e; --dica-b:#6C67BD;
+    --sky:#697B93; --pro:#cbd5e1; --azul:#3B9EFF;
+    --bad:#F0918A; --badbg:#2a1214; --ok:#6C67BD;
     color-scheme:dark;
   }
   body.light{
     --bg:#f6f7f9; --bg2:#eceef2; --card:#ffffff; --line:#e1e3ea; --dash:#b4b7c4;
     --txt:#1a1a22; --mut:#5b5b68;
-    --amb-t:#1a1a22; --amb:#a16207; --link:#854d0e; --foco:#1a1a22;
-    --dica:#FEF9C3; --dica-b:#EAB308;
-    --sky:#0369a1; --pro:#b45309; --azul:#0b63c4;
+    --amb-t:#1a1a22; --amb:#6C67BD; --link:#6C67BD; --foco:#1a1a22;
+    --dica:#6C67BD; --dica-b:#6C67BD;
+    --sky:#697B93; --pro:#b45309; --azul:#0b63c4;
     --bad:#A83426; --badbg:#fdecea; --ok:#0E6B55;
     color-scheme:light;
   }
@@ -40,7 +41,7 @@
   h1,h2,h3{font-family:Sora,system-ui,sans-serif;margin:0;line-height:1.12;letter-spacing:-.02em}
   p{margin:0}
   a{color:var(--link);text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:3px}
-  body.light a{text-decoration-color:#FACC15;text-decoration-thickness:3px}
+  body.light a{text-decoration-color:#6C67BD;text-decoration-thickness:3px}
   :focus-visible{outline:2px solid var(--foco);outline-offset:3px;border-radius:4px}
   svg{flex:none}
   code,.mono{font-family:"JetBrains Mono",ui-monospace,Menlo,Consolas,monospace}
@@ -54,7 +55,7 @@
   .topo a{text-decoration:none;font:600 .875rem Sora,sans-serif}
   .marca{display:inline-flex;align-items:center;gap:7px}
   .marca .logo{color:var(--amb-t)}
-  .marca .inema{color:var(--sky)} .marca .pro{color:var(--pro)} .marca .sep{color:var(--mut);opacity:.6}
+  .marca .arckhe{color:var(--sky)} .marca .pro{color:var(--pro)} .marca .sep{color:var(--mut);opacity:.6}
   .menu{display:flex;gap:4px 18px;flex-wrap:wrap}
   .menu a{color:var(--mut)} .menu a:hover{color:var(--txt)}
   .lang{display:inline-flex;gap:2px}
@@ -67,11 +68,11 @@
   .marcao{display:flex;align-items:baseline;flex-wrap:wrap;gap:4px 14px;margin-bottom:16px}
   .marcao .nm{font:800 clamp(2rem,4.4vw,2.9rem)/1 Sora,sans-serif;letter-spacing:-.01em;text-transform:uppercase;color:var(--azul)}
   .marcao .esp{font:800 clamp(.95rem,1.7vw,1.15rem)/1.25 Sora,sans-serif;letter-spacing:.05em;text-transform:uppercase;color:var(--amb-t)}
-  body.light .marcao .esp{background:linear-gradient(transparent 55%,#FACC15 55%);padding:0 .2em}
+  body.light .marcao .esp{background:linear-gradient(transparent 55%,#6C67BD 55%);padding:0 .2em}
   .manchete{display:block;font-size:clamp(1.7rem,3.6vw,2.5rem);font-weight:800;line-height:1.08;letter-spacing:-.03em}
   .manchete .l{display:block;text-wrap:balance}
   .manchete em{font-style:normal;color:var(--amb-t)}
-  body.light .manchete em{background:linear-gradient(transparent 62%,#FACC15 62%)}
+  body.light .manchete em{background:linear-gradient(transparent 62%,#6C67BD 62%)}
   .lead{font-size:clamp(1.05rem,1.45vw,1.18rem);line-height:1.55;margin-top:18px;max-width:34em}
   .cta{display:flex;flex-wrap:wrap;gap:12px}
   .btn{display:inline-flex;align-items:center;justify-content:center;gap:.55em;min-height:50px;padding:.7em 1.3em;border-radius:10px;border:1px solid var(--fill);background:var(--fill);color:var(--tinta);font:800 1rem Sora,sans-serif;text-decoration:none;cursor:pointer}
@@ -183,7 +184,7 @@
   .medido{border-left:3px solid var(--fill);padding-left:12px;font-weight:500}
   .msgs{display:grid;gap:10px;margin-top:6px}
   .msg{background:#1f2c33;color:#e9edef;border-radius:14px 14px 14px 4px;padding:12px 14px;font-size:.97rem;max-width:30em}
-  .msg u{color:#53bdeb;text-decoration:underline}
+  .msg u{color:#697B93;text-decoration:underline}
   .lista{list-style:none;margin:0;padding:0}
   .lista li{display:flex;gap:12px;align-items:flex-start;padding:12px 0;border-top:1px solid var(--line)}
   .lista li:first-child{border-top:none}
@@ -240,7 +241,7 @@
   footer .wrap{display:flex;flex-wrap:wrap;gap:10px 22px;align-items:center;justify-content:space-between}
   footer nav{display:flex;flex-wrap:wrap;gap:6px 18px}
   footer a{color:var(--mut)}
-  footer a.inema{color:var(--sky)}
+  footer a.arckhe{color:var(--sky)}
   .tema{background:transparent;border:1px solid var(--line);color:var(--mut);border-radius:10px;min-height:40px;padding:.4em .9em;font:600 .875rem Sora,sans-serif;cursor:pointer}
 
   @media (max-width:900px){
@@ -306,11 +307,9 @@
 <body>
 <div class="topo"><div class="wrap">
   <span class="marca">
-    <a class="logo" href="#top">🚦 INEMA Traffic AI</a>
+    <a class="logo" href="#top">🚦 ARCKHÉ AI Traffic AI</a>
     <span class="sep" aria-hidden="true">|</span>
-    <a class="inema" href="https://inema.club" target="_blank" rel="noopener">INEMA.CLUB</a>
-    <span class="sep" aria-hidden="true">-</span>
-    <a class="pro" href="https://inema.pro" target="_blank" rel="noopener">PRO</a>
+    <a class="arckhe" href="https://arckhe" target="_blank" rel="noopener">ARCKHÉ AI</a>
   </span>
   <nav class="menu" aria-label="Sections"><a href="#jeitos">The 3 locks</a><a href="#importantes">Questions</a><a href="#comecar">In practice</a><a href="#prova">Measured</a></nav>
   <span class="lang" aria-label="Language"><a href="../">PT</a><a class="on" aria-current="true" href="./">EN</a><a href="../es/">ES</a></span>
@@ -319,7 +318,7 @@
 <header class="hero" id="top"><div class="wrap">
 <div class="h-top">
 <h1>
-<span class="marcao"><span class="nm">TRAFFIC AI</span> <span class="esp">INEMA Traffic AI: an ad agency with brakes</span></span><span class="vh">: </span>
+<span class="marcao"><span class="nm">TRAFFIC AI</span> <span class="esp">ARCKHÉ AI Traffic AI: an ad agency with brakes</span></span><span class="vh">: </span>
 <span class="manchete"><span class="l">Install the AI agency.</span> <span class="l">It runs Meta and Google.</span> <span class="l"><em>You approve increases.</em></span></span>
 </h1>
 <p class="lead">This kit installs a paid ads agency on your computer or on a rented server (VPS). It collects your numbers from Meta Ads and Google Ads, judges each ad, and suggests pausing it or changing the budget. You approve on the dashboard, and the program only acts within the limits you signed off on.</p>
@@ -328,7 +327,7 @@
 <div class="h-bot">
 <div class="cta">
 <a class="btn" href="#comecar">Copy the prompt and start</a>
-<a class="btn ghost" href="https://japa.inema.club" target="_blank" rel="noopener">Open the test dashboard</a>
+<a class="btn ghost" href="https://japa.arckhe" target="_blank" rel="noopener">Open the test dashboard</a>
 </div>
 <ul class="fatos">
 <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Free and open. The test dashboard runs as a simulation, with no real account.</span></li>
@@ -632,7 +631,7 @@
 <section id="precisa"><div class="wrap">
 <p class="kicker">Before you install</p>
 <h2>What you need, and what the kit doesn't promise</h2>
-<p class="sub"><strong>Just want to look?</strong> The <a href="https://japa.inema.club" target="_blank" rel="noopener">test dashboard</a> is online, with username admin and password simulacao123.</p>
+<p class="sub"><strong>Just want to look?</strong> The <a href="https://japa.arckhe" target="_blank" rel="noopener">test dashboard</a> is online, with username admin and password simulacao123.</p>
 <div class="duas">
 <div class="bloco">
 <h3>You need</h3>
@@ -675,13 +674,13 @@
 <button class="btn" id="copiar" type="button">
 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span id="copiarTxt">Copy the prompt</span></button>
 </div>
-<pre id="pedidoTxt">Read the repository https://github.com/inematds/agencia-japa (the README, SIMULACAO.md, and TORNAR-REAL.md). Explain to me in plain language what this system does, what the three money locks are, and what it doesn't do yet. Don't install or change anything until I say yes. Once I say yes: download the kit into a folder of mine, install whatever is missing, run the tests, and show me that they passed. Then start the simulation with operacao/demo-local.sh, open the dashboard in the browser, and walk me through the SIMULACAO.md script: log in as admin (password simulacao123), approve a proposal, create the sample campaign serum-meta in the "Campanhas para criar" block of client SIM-A (it starts out paused), ask to activate it, press "Parar", and resume. Everything in simulation: don't use any real keys and don't turn on real mode. At the end, tell me what I would need to connect it to my own accounts, following TORNAR-REAL.md.</pre>
+<pre id="pedidoTxt">Read the repository https://github.com/linnoff88-dev/arckhe-agencia-japa (the README, SIMULACAO.md, and TORNAR-REAL.md). Explain to me in plain language what this system does, what the three money locks are, and what it doesn't do yet. Don't install or change anything until I say yes. Once I say yes: download the kit into a folder of mine, install whatever is missing, run the tests, and show me that they passed. Then start the simulation with operacao/demo-local.sh, open the dashboard in the browser, and walk me through the SIMULACAO.md script: log in as admin (password simulacao123), approve a proposal, create the sample campaign serum-meta in the "Campanhas para criar" block of client SIM-A (it starts out paused), ask to activate it, press "Parar", and resume. Everything in simulation: don't use any real keys and don't turn on real mode. At the end, tell me what I would need to connect it to my own accounts, following TORNAR-REAL.md.</pre>
 </div>
 <span aria-live="polite" class="vh" id="aviso" role="status"></span>
 <div class="cartoes3">
-<div class="bloco"><h3>Just want to look, without installing?</h3><p class="mut">Open the <a href="https://japa.inema.club" target="_blank" rel="noopener">test dashboard</a> and log in with admin and simulacao123. It's a simulation, so feel free to approve and stop things. For now, creating a campaign only works in the simulation on your own computer.</p></div>
-<div class="bloco"><h3>Where do I download it?</h3><p class="mut">There's no installer: the kit runs straight from the code. The repository is <a href="https://github.com/inematds/agencia-japa" target="_blank" rel="noopener">github.com/inematds/agencia-japa</a>.</p></div>
-<div class="bloco"><h3>Are you technical?</h3><p class="mut">The commands and files are in the <a href="https://github.com/inematds/agencia-japa/blob/main/README.en.md" target="_blank" rel="noopener">README</a>. To build it from scratch, see the <a href="https://github.com/inematds/agencia-japa/blob/main/PLAYBOOK.md" target="_blank" rel="noopener">playbook</a>.</p></div>
+<div class="bloco"><h3>Just want to look, without installing?</h3><p class="mut">Open the <a href="https://japa.arckhe" target="_blank" rel="noopener">test dashboard</a> and log in with admin and simulacao123. It's a simulation, so feel free to approve and stop things. For now, creating a campaign only works in the simulation on your own computer.</p></div>
+<div class="bloco"><h3>Where do I download it?</h3><p class="mut">There's no installer: the kit runs straight from the code. The repository is <a href="https://github.com/linnoff88-dev/arckhe-agencia-japa" target="_blank" rel="noopener">github.com/linnoff88-dev/arckhe-agencia-japa</a>.</p></div>
+<div class="bloco"><h3>Are you technical?</h3><p class="mut">The commands and files are in the <a href="https://github.com/linnoff88-dev/arckhe-agencia-japa/blob/main/README.en.md" target="_blank" rel="noopener">README</a>. To build it from scratch, see the <a href="https://github.com/linnoff88-dev/arckhe-agencia-japa/blob/main/PLAYBOOK.md" target="_blank" rel="noopener">playbook</a>.</p></div>
 </div>
 </div></div></section>
 
@@ -739,18 +738,18 @@
 
 <section class="fecho"><div class="wrap">
 <h2>Would you let an AI handle your ad budget with no brakes?</h2>
-<p>INEMA Traffic AI is free at inema.club, right on the web.</p>
+<p>ARCKHÉ AI Traffic AI is free at arckhe, right on the web.</p>
 <div class="cta"><a class="btn" href="#comecar">Copy the prompt and start</a></div>
-<p class="tresv"><a href="https://github.com/inematds/agencia-japa/blob/main/SIMULACAO.md" target="_blank" rel="noopener">Simulation guide (in Portuguese)</a><a href="https://github.com/inematds/agencia-japa/blob/main/PLAYBOOK.md" target="_blank" rel="noopener">Build it from scratch (playbook)</a><a href="https://github.com/inematds/agencia-japa" target="_blank" rel="noopener">The kit on GitHub</a></p>
+<p class="tresv"><a href="https://github.com/linnoff88-dev/arckhe-agencia-japa/blob/main/SIMULACAO.md" target="_blank" rel="noopener">Simulation guide (in Portuguese)</a><a href="https://github.com/linnoff88-dev/arckhe-agencia-japa/blob/main/PLAYBOOK.md" target="_blank" rel="noopener">Build it from scratch (playbook)</a><a href="https://github.com/linnoff88-dev/arckhe-agencia-japa" target="_blank" rel="noopener">The kit on GitHub</a></p>
 </div></section>
 
 </main>
 
 <footer><div class="wrap">
   <nav aria-label="Footer">
-    <span>INEMA Traffic AI · an INEMA kit</span>
-    <a class="inema" href="https://inema.club" target="_blank" rel="noopener">INEMA.CLUB</a>
-    <a href="https://github.com/inematds/agencia-japa" target="_blank" rel="noopener">GitHub</a>
+    <span>ARCKHÉ AI Traffic AI · an ARCKHÉ AI kit</span>
+    <a class="arckhe" href="https://arckhe" target="_blank" rel="noopener">ARCKHÉ AI</a>
+    <a href="https://github.com/linnoff88-dev/arckhe-agencia-japa" target="_blank" rel="noopener">GitHub</a>
   </nav>
   <button class="tema" id="tema" type="button">Light theme</button>
 </div></footer>

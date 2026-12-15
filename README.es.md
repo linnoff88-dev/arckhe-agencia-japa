@@ -1,6 +1,6 @@
-# INEMA Traffic AI — agencia de tráfico pagado con freno
+# ARCKHÉ AI Traffic AI — agencia de tráfico pagado con freno
 
-[![INEMA Traffic AI](guia/assets/banner-es.jpg)](https://inematds.github.io/agencia-japa/guia/es/)
+[![ARCKHÉ AI Traffic AI](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-agencia-japa/guia/es/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
@@ -16,7 +16,7 @@ Hoy funciona solo en simulación. Conectarlo a las cuentas reales es un paso que
 
 ## 📖 Guía de uso
 
-Guía completa (landing + paso a paso): **https://inematds.github.io/agencia-japa/guia/es/** · Construir desde cero: [PLAYBOOK.md (en portugués)](PLAYBOOK.md)
+Guía completa (landing + paso a paso): **https://linnoff88-dev.github.io/arckhe-agencia-japa/guia/es/** · Construir desde cero: [PLAYBOOK.md (en portugués)](PLAYBOOK.md)
 
 ---
 
@@ -33,7 +33,7 @@ siempre dentro de los límites que tú aprobaste. La IA sugiere; **quien mueve e
 
 | Dónde | Dirección | Usuario / contraseña |
 |---|---|---|
-| VPS de prueba | https://japa.inema.club | `admin` / `simulacao123` (todo) · `cliente` / `simulacao123` (solo el SIM-A) |
+| VPS de prueba | https://japa.arckhe | `admin` / `simulacao123` (todo) · `cliente` / `simulacao123` (solo el SIM-A) |
 | Tu máquina | `operacao/demo-local.sh` → http://127.0.0.1:8710 | los mismos |
 
 La contraseña `simulacao123` solo sirve en la simulación: con el modo real activado, el panel rechaza el inicio de sesión con ella.
@@ -61,7 +61,7 @@ vía, separada: **crear campaña**, siempre con tu clic y siempre pausada (secci
 ## Crear campaña (pausada) — novedad en la v0.3.0, solo en el simulador
 
 Hasta ahora el sistema solo se ocupaba de campañas que ya existían. Ahora también **crea** campañas, con dos aprobaciones tuyas.
-Hoy funciona en la simulación de tu computadora (`operacao/demo-local.sh`); en el panel de prueba (japa.inema.club)
+Hoy funciona en la simulación de tu computadora (`operacao/demo-local.sh`); en el panel de prueba (japa.arckhe)
 llega después de la medición de 48 h en curso, prevista para terminar el 16/12/2026.
 
 1. **La IA escribe la campaña en un archivo** (`clientes/<id>/criar/<nome>.json`): presupuesto por día, público o
@@ -122,7 +122,7 @@ Subir de nivel: solo un humano, en el panel, escribiendo el nivel y el cliente. 
 | 4 | Desplegar en la VPS (la primera vez siembra clientes simulados y usuarios) | `operacao/instalar.sh --primeira` | 🧠 |
 | 5 | Actualizar la VPS | `operacao/instalar.sh` | 🧠 |
 | 6 | Operación continua: recolección, juez, ejecución de las aprobadas cada 5 min | servicio `nucleo` del compose (`trafego daemon`) | ⚙️ |
-| 7 | Aprobar o rechazar propuestas, parar, reanudar | panel `https://japa.inema.club` | 🧠 |
+| 7 | Aprobar o rechazar propuestas, parar, reanudar | panel `https://japa.arckhe` | 🧠 |
 | 8 | Copia de seguridad cifrada diaria (14 días) | timer `agencia-japa-backup.timer` → `operacao/backup.sh` | ⚙️ |
 | 9 | Comprobar la salud | `docker compose -p agencia-japa exec nucleo python3 -m trafego saude --janela 48h` | ⚙️ |
 | 10 | Diagnóstico/estrategia/creativos de un cliente (por la suscripción, nunca API) | `TRAFEGO_IA_MOTOR=assinatura python3 -m trafego ia --cliente <id>` | 🤖 |

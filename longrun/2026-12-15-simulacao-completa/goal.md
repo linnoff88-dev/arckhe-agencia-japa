@@ -9,7 +9,7 @@ atualizados, e a VPS7 recebendo a versão nova só depois do fim das 48 h.
 
 Ordem: pedido do Nei em 15/12/2026 ("certo então faça tudo", depois de "seria tudo feito inicialmente no simulador
 ok"), com as sugestões aceitas: F1 → F4 → F2 → F3 → F5 → F6 → F7 → F8; criar e ativar em 2 cliques;
-`criacoes_por_dia` = 2; criativos com imagem/vídeo pelo pipeline INEMA (Codex pela assinatura).
+`criacoes_por_dia` = 2; criativos com imagem/vídeo pelo pipeline ARCKHÉ AI (Codex pela assinatura).
 
 ## Critérios de pronto (verificáveis)
 
@@ -43,7 +43,7 @@ ok"), com as sugestões aceitas: F1 → F4 → F2 → F3 → F5 → F6 → F7 �
 
 ## Restrições
 - só pela assinatura (sem API sem autorização); nenhum modelo local novo
-- não mexer em: inema-motores, outros contêineres da VPS7, config global do Codex, Vercel
+- não mexer em: arckhe-motores, outros contêineres da VPS7, config global do Codex, Vercel
 - contrato do simulador muda só com linha no DECISOES e tag nova
 
 ## Portões humanos (parar e perguntar)

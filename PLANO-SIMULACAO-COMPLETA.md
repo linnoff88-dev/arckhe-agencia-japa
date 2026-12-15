@@ -2,7 +2,7 @@
 
 > Pedido do Nei (15/12/2026): "planeje a criação de campanha pausada, no simulador" e "olhando o projeto e os docs
 > que lhe passei, se for fazer tudo, o que precisaríamos fazer na simulação completa".
-> Base: `PROMPT_INEMA_TRAFFIC_AI.md` (29 seções) e `agencia_autonoma_ia.md`. Estado de partida: v0.2.0 (marco S).
+> Base: `PROMPT_ARCKHE_TRAFFIC_AI.md` (29 seções) e `agencia_autonoma_ia.md`. Estado de partida: v0.2.0 (marco S).
 > Este arquivo é plano. Nada daqui está implementado. Nada daqui toca conta real.
 
 ## 0. Correção do que eu disse ao Nei
@@ -23,7 +23,7 @@ Legenda: ✅ feito no simulador · 🟡 parcial · ❌ falta · 🚫 a simulaç�
 | 7 Google Ads | 🟡 | **criar campanha de Pesquisa (F1)**; palavras-chave e negativas; anúncios responsivos; lances; segmentação geográfica; relatório de termos de pesquisa; renovação do OAuth (lacuna L1 do `TORNAR-REAL.md`) |
 | 8 Inteligência de mercado | ❌ | concorrentes, biblioteca de anúncios e tendências com fonte, data e confiança (no simulador: fontes fictícias marcadas SIMULADO) |
 | 9 Estratégia | 🟡 | estratégia vira **especificação de campanha** (JSON validado), não só texto; critérios de parada e expansão ligados ao juiz |
-| 10 Criativos | 🟡 | hoje são textos; falta imagem, banner, carrossel e vídeo pelo pipeline INEMA (Codex image_gen, explicavideos), com versão ligada ao desempenho |
+| 10 Criativos | 🟡 | hoje são textos; falta imagem, banner, carrossel e vídeo pelo pipeline ARCKHÉ AI (Codex image_gen, explicavideos), com versão ligada ao desempenho |
 | 11 Landing e conversões | ❌ | página simulada com formulário e WhatsApp, UTMs, Pixel/CAPI simulados, conversão atrasada, deduplicação de eventos, conversão offline, LGPD (consentimento) |
 | 12 Monitoramento | 🟡 | CPC, CPM, ROAS, receita, alcance, região e dispositivo; hoje: gasto, impressões, cliques, CTR, frequência, conversões |
 | 13 Otimização | 🟡 | redistribuir verba entre campanhas, propor testes A/B, desfazer mudança que piorou, peso de sazonalidade |
@@ -49,7 +49,7 @@ suporte"); RPA (etapa 8, depois de tudo estável); centenas de clientes reais.
 |---|---|---|---|
 | **F1** | Criação de campanha **pausada** (Meta e Google Pesquisa) + pedir "ativar" no painel | grande: 3 a 4 sessões | contrato v1.2 do simulador |
 | F2 | Google completo: palavras-chave, negativas, termos de pesquisa, geo, lances | média: 2 sessões | F1 |
-| F3 | Criativos com imagem e vídeo (pipeline INEMA), biblioteca versionada, ligação com desempenho | média: 2 sessões | F1 |
+| F3 | Criativos com imagem e vídeo (pipeline ARCKHÉ AI), biblioteca versionada, ligação com desempenho | média: 2 sessões | F1 |
 | F4 | Conversões: landing simulada, UTM, Pixel/CAPI simulados, atraso, deduplicação, ROAS e receita | grande: 3 sessões | F1 |
 | F5 | Otimização ampla: redistribuir, A/B, desfazer, autonomia por campanha, simulação histórica | média: 2 sessões | F4 |
 | F6 | Painel e portal completos: cadastro de cliente, onboarding por formulário, filtros, relatórios semanal/mensal e PDF | média: 2 a 3 sessões | F4 |
@@ -156,4 +156,4 @@ canário) e precisa da permissão `ads_management` no Meta e de acesso padrão n
    ROAS nem relatório honesto).
 2. **Criar e ativar em dois cliques** (sugestão) ou um clique só que cria e já pede a ativação.
 3. **Limite de criações por dia** (sugestão: 2 por cliente).
-4. **Criativo com imagem e vídeo** usa o pipeline INEMA (Codex pela assinatura) — confirma.
+4. **Criativo com imagem e vídeo** usa o pipeline ARCKHÉ AI (Codex pela assinatura) — confirma.

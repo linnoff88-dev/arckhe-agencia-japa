@@ -2,7 +2,7 @@
 
 ## 1. Objetivo
 
-Construir uma agência digital capaz de pesquisar mercados, planejar campanhas, produzir conteúdo, publicar, medir resultados e melhorar continuamente. A arquitetura deve aproveitar Claude Code, Codex, modelos locais e a infraestrutura INEMA existente, evoluindo de AL3 para AL4 e AL5.
+Construir uma agência digital capaz de pesquisar mercados, planejar campanhas, produzir conteúdo, publicar, medir resultados e melhorar continuamente. A arquitetura deve aproveitar Claude Code, Codex, modelos locais e a infraestrutura ARCKHÉ AI existente, evoluindo de AL3 para AL4 e AL5.
 
 ## 2. Estrutura funcional
 
@@ -88,7 +88,7 @@ Inventário coletado na pesquisa anterior. Quantidades e licenças refletem as d
 - Vibe Marketer: avaliar integrações e maturidade antes de adotar.
 - Marketing Agency in a Box: aproveitar conhecimento; verificar maturidade do painel.
 
-## 6. Arquitetura integrada INEMA
+## 6. Arquitetura integrada ARCKHÉ AI
 
 ```mermaid
 flowchart TD
@@ -150,7 +150,7 @@ git clone https://github.com/iamevandrake/opensoul.git
 1. Clonar em ambiente isolado e fixar versões.
 2. Auditar licenças, dependências, scripts, segurança e integrações.
 3. Inventariar agentes e skills; eliminar duplicidades.
-4. Selecionar componentes com valor comprovado e adaptar ao padrão INEMA.
+4. Selecionar componentes com valor comprovado e adaptar ao padrão ARCKHÉ AI.
 5. Criar um piloto de ponta a ponta com cliente de teste, dados autorizados e publicação simulada.
 6. Medir qualidade, custo, duração, falhas e intervenção humana.
 7. Promover processos estáveis de AL3 para AL4 e posteriormente AL5, mantendo reversibilidade.
@@ -163,12 +163,12 @@ Vender serviços recorrentes executados pela agência, em vez de apenas vender u
 
 | Produto | Público |
 |---|---|
-| INEMA Imob AI | Imobiliárias e corretores |
-| INEMA Legal AI | Escritórios de advocacia |
-| INEMA Contábil AI | Contadores |
-| INEMA Seguros AI | Corretores de seguros |
-| INEMA Commerce AI | Pequenos comerciantes |
-| INEMA Marketing AI | Agências de publicidade |
+| ARCKHÉ AI Imob AI | Imobiliárias e corretores |
+| ARCKHÉ AI Legal AI | Escritórios de advocacia |
+| ARCKHÉ AI Contábil AI | Contadores |
+| ARCKHÉ AI Seguros AI | Corretores de seguros |
+| ARCKHÉ AI Commerce AI | Pequenos comerciantes |
+| ARCKHÉ AI Marketing AI | Agências de publicidade |
 
 Adaptar publicidade, privacidade e aprovação às regras de cada profissão. Fechar o ciclo: pesquisar, produzir, publicar, medir, aprender e melhorar, sem prometer vendas garantidas.
 

@@ -44,14 +44,14 @@ echo "== subindo"
 echo "== backup diário (timer do host)"
 "${S[@]}" "cat > /etc/systemd/system/agencia-japa-backup.service <<'EOF'
 [Unit]
-Description=INEMA Traffic AI - backup criptografado
+Description=ARCKHÉ AI Traffic AI - backup criptografado
 [Service]
 Type=oneshot
 ExecStart=$R/operacao/backup.sh
 EOF
 cat > /etc/systemd/system/agencia-japa-backup.timer <<'EOF'
 [Unit]
-Description=INEMA Traffic AI - backup diário
+Description=ARCKHÉ AI Traffic AI - backup diário
 [Timer]
 OnCalendar=*-*-* 06:30:00
 Persistent=true

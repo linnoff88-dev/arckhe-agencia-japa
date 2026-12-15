@@ -1,4 +1,4 @@
-# MISSÃO: Construir uma agência autônoma de tráfego pago — INEMA Traffic AI
+# MISSÃO: Construir uma agência autônoma de tráfego pago — ARCKHÉ AI Traffic AI
 
 ## 1. Objetivo
 Construir do zero um produto completo, profissional, multiclientes e operacional para Meta Ads e Google Ads: diagnóstico, estratégia, criação, publicação, monitoramento, otimização e relatórios. Não entregar apenas protótipo, prompts ou agentes. Entregar código testado, documentado e instalado na VPS, preparado para clientes reais e operação contínua.

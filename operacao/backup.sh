@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 # Backup criptografado de dados/ (bancos por cópia consistente do SQLite) + clientes/. Roda no host como root.
-# Chave: /opt/agencia-japa/segredos/backup.key (600). Retenção: 14 dias. Saída: /opt/agencia-japa/backups/
+# Chave: /opt/arckhe-agencia-japa/segredos/backup.key (600). Retenção: 14 dias. Saída: /opt/arckhe-agencia-japa/backups/
 set -euo pipefail
 R=${RAIZ:-/opt/agencia-japa}
 CHAVE=$R/segredos/backup.key

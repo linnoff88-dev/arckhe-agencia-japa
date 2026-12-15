@@ -1,6 +1,6 @@
-# INEMA Traffic AI — agência de tráfego pago com freio
+# ARCKHÉ AI Traffic AI — agência de tráfego pago com freio
 
-[![INEMA Traffic AI](guia/assets/banner.jpg)](https://inematds.github.io/agencia-japa/guia/)
+[![ARCKHÉ AI Traffic AI](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-agencia-japa/guia/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
@@ -16,7 +16,7 @@ Hoje ele roda só em simulação. Ligar nas contas reais é um passo seu, com as
 
 ## 📖 Guia de uso
 
-Guia completo (landing + passo a passo): **https://inematds.github.io/agencia-japa/guia/** · Construir do zero: [PLAYBOOK.md](PLAYBOOK.md)
+Guia completo (landing + passo a passo): **https://linnoff88-dev.github.io/arckhe-agencia-japa/guia/** · Construir do zero: [PLAYBOOK.md](PLAYBOOK.md)
 
 ---
 
@@ -33,7 +33,7 @@ sempre dentro de limites que você aprovou. A IA sugere; **quem mexe no dinheiro
 
 | Onde | Endereço | Usuário / senha |
 |---|---|---|
-| VPS de teste | https://japa.inema.club | `admin` / `simulacao123` (tudo) · `cliente` / `simulacao123` (só o SIM-A) |
+| VPS de teste | https://japa.arckhe | `admin` / `simulacao123` (tudo) · `cliente` / `simulacao123` (só o SIM-A) |
 | Sua máquina | `operacao/demo-local.sh` → http://127.0.0.1:8710 | os mesmos |
 
 A senha `simulacao123` vale só na simulação: com o modo real ligado, o painel recusa o login com ela.
@@ -61,7 +61,7 @@ caminho, separado: **criar campanha**, sempre com o seu clique e sempre pausada 
 ## Criar campanha (pausada) — novo na v0.3.0, só no simulador
 
 Até aqui o sistema só cuidava de campanhas que já existiam. Agora ele também **cria**, com duas aprovações suas.
-Hoje funciona na simulação do seu computador (`operacao/demo-local.sh`); no painel de teste (japa.inema.club) entra
+Hoje funciona na simulação do seu computador (`operacao/demo-local.sh`); no painel de teste (japa.arckhe) entra
 depois da medição de 48 h em curso, prevista para terminar em 16/12/2026.
 
 
@@ -123,7 +123,7 @@ Subir de nível: só um humano, no painel, digitando o nível e o cliente. Desce
 | 4 | Implantar na VPS (primeira vez semeia clientes simulados e usuários) | `operacao/instalar.sh --primeira` | 🧠 |
 | 5 | Atualizar a VPS | `operacao/instalar.sh` | 🧠 |
 | 6 | Operação contínua: coleta, juiz, execução das aprovadas a cada 5 min | serviço `nucleo` do compose (`trafego daemon`) | ⚙️ |
-| 7 | Aprovar ou recusar propostas, parar, retomar | painel `https://japa.inema.club` | 🧠 |
+| 7 | Aprovar ou recusar propostas, parar, retomar | painel `https://japa.arckhe` | 🧠 |
 | 8 | Backup criptografado diário (14 dias) | timer `agencia-japa-backup.timer` → `operacao/backup.sh` | ⚙️ |
 | 9 | Conferir saúde | `docker compose -p agencia-japa exec nucleo python3 -m trafego saude --janela 48h` | ⚙️ |
 | 10 | Diagnóstico/estratégia/criativos de um cliente (pela assinatura, nunca API) | `TRAFEGO_IA_MOTOR=assinatura python3 -m trafego ia --cliente <id>` | 🤖 |

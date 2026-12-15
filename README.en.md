@@ -1,6 +1,6 @@
-# INEMA Traffic AI — a paid traffic agency with a brake
+# ARCKHÉ AI Traffic AI — a paid traffic agency with a brake
 
-[![INEMA Traffic AI](guia/assets/banner-en.jpg)](https://inematds.github.io/agencia-japa/guia/en/)
+[![ARCKHÉ AI Traffic AI](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-agencia-japa/guia/en/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
@@ -16,7 +16,7 @@ Today it runs only in simulation. Connecting it to real accounts is your move, w
 
 ## 📖 User guide
 
-Full guide (landing + step by step): **https://inematds.github.io/agencia-japa/guia/en/** · Build from scratch: [PLAYBOOK.md (in Portuguese)](PLAYBOOK.md)
+Full guide (landing + step by step): **https://linnoff88-dev.github.io/arckhe-agencia-japa/guia/en/** · Build from scratch: [PLAYBOOK.md (in Portuguese)](PLAYBOOK.md)
 
 ---
 
@@ -33,7 +33,7 @@ always within limits you have approved. The AI suggests; **what touches the mone
 
 | Where | Address | Username / password |
 |---|---|---|
-| Test VPS | https://japa.inema.club | `admin` / `simulacao123` (everything) · `cliente` / `simulacao123` (SIM-A only) |
+| Test VPS | https://japa.arckhe | `admin` / `simulacao123` (everything) · `cliente` / `simulacao123` (SIM-A only) |
 | Your machine | `operacao/demo-local.sh` → http://127.0.0.1:8710 | the same |
 
 The password `simulacao123` only works in the simulation: with real mode turned on, the dashboard refuses login with it.
@@ -61,7 +61,7 @@ separate path: **create campaign**, always with your click and always paused (se
 ## Create campaign (paused) — new in v0.3.0, simulator only
 
 Until now the system only managed campaigns that already existed. Now it also **creates** them, with two approvals from you.
-Today it works in the simulation on your computer (`operacao/demo-local.sh`); on the test dashboard (japa.inema.club)
+Today it works in the simulation on your computer (`operacao/demo-local.sh`); on the test dashboard (japa.arckhe)
 it arrives after the 48-hour measurement in progress, expected to end on 12/16/2026.
 
 
@@ -123,7 +123,7 @@ Moving up a level: only a human, on the dashboard, by typing the level and the c
 | 4 | Deploy to the VPS (first time seeds simulated clients and users) | `operacao/instalar.sh --primeira` | 🧠 |
 | 5 | Update the VPS | `operacao/instalar.sh` | 🧠 |
 | 6 | Continuous operation: collection, judge, execution of approved items every 5 min | compose `nucleo` service (`trafego daemon`) | ⚙️ |
-| 7 | Approve or reject proposals, stop, resume | dashboard `https://japa.inema.club` | 🧠 |
+| 7 | Approve or reject proposals, stop, resume | dashboard `https://japa.arckhe` | 🧠 |
 | 8 | Daily encrypted backup (14 days) | timer `agencia-japa-backup.timer` → `operacao/backup.sh` | ⚙️ |
 | 9 | Check health | `docker compose -p agencia-japa exec nucleo python3 -m trafego saude --janela 48h` | ⚙️ |
 | 10 | Diagnosis/strategy/creatives for a client (via subscription, never API) | `TRAFEGO_IA_MOTOR=assinatura python3 -m trafego ia --cliente <id>` | 🤖 |

@@ -1,4 +1,4 @@
-# PLANO — INEMA Traffic AI: operacional em simulação na VPS, pronto para receber as chaves
+# PLANO — ARCKHÉ AI Traffic AI: operacional em simulação na VPS, pronto para receber as chaves
 
 Data: 13/12/2026 (revisão 2). Base: `ANALISE.md` (ler antes). Este plano não implementa nada; diz o que construir, em
 que ordem, como provar e onde parar para o Nei.
@@ -13,7 +13,7 @@ O que isso muda em relação à revisão 1:
 - **Pronto** = tudo operacional e validado em simulação de ponta a ponta na VPS, mais a **lista exata** do que só se
   valida com chave real.
 - O Google entra agora (em simulação), com o mesmo desenho do Meta.
-- No fim: guia, repositório `inematds/agencia-japa`, portal e tópico no Telegram INEMA.VIBE.
+- No fim: guia, repositório `linnoff88-dev/agencia-japa`, portal e tópico no Telegram ARCKHÉ AI.VIBE.
 
 O que **não** muda: o dinheiro continua em código determinístico; com chave real, todo cliente começa em shadow
 (só leitura); escrever na plataforma continua atrás de portão do Nei. "Trocar para real" liga o adaptador; **não**
@@ -383,7 +383,7 @@ MARCO R   R1 chaves de leitura ─► gravar e comparar contrato ─► 14 dias 
 
 Acesso às plataformas (fatos e fontes no `ANALISE.md` §7) saiu do caminho crítico do marco S e entra no do marco R:
 
-- **Meta, conta própria do INEMA:** na *permissão*, acesso padrão basta, sem App Review; a leitura do shadow começa
+- **Meta, conta própria do ARCKHÉ AI:** na *permissão*, acesso padrão basta, sem App Review; a leitura do shadow começa
   em horas depois de o Nei criar o app e o usuário do sistema. No *nível da API de marketing*, porém, o app nasce em
   **acesso limitado**, que a doc descreve como "só para desenvolvimento", não adequado a anúncios ao vivo; o **acesso
   completo** exige 500 chamadas em 15 dias, erro < 15% e App Review. Fica na lista V (item V7b), a resolver **antes
@@ -403,7 +403,7 @@ Condição: o contrato é fechado na Fase 0 e só muda com decisão registrada. 
 | A. Dinheiro | Claude Code (raciocínio alto) | M1–M4, M6 reconciliação | Invariantes e concorrência |
 | B. Simulador e adaptadores | Codex | M5, cenários, gerador de dados sintéticos | Volume de código com contrato claro |
 | C. Testes de contrato | o motor **oposto** ao que implementa | `testes/contrato/`, `simulador/contrato/` | Quem escreve o teste não é quem vai passar nele; e o simulador não é escrito por quem escreveu o adaptador |
-| D. Painel e relatório | Codex | M10, M11 | Segue `~/projetos/inema-design/DESIGN.md` |
+| D. Painel e relatório | Codex | M10, M11 | Segue `~/projetos/arckhe-design/DESIGN.md` |
 | E. Conteúdo | Codex (`image_gen`) + Claude (`claude -p`) via EngineBridge | M12 | Imagem padrão do ambiente é o Codex |
 | F. Operação e VPS | Claude Code, na sessão principal | M13 | Toca máquina compartilhada: um só par de mãos |
 
@@ -468,7 +468,7 @@ Cada checkpoint tem prova e condição de parada. Não avançar com prova falhan
 
 | # | Fazer | Prova (`comando → saída`) | Parar e chamar o Nei se |
 |---|---|---|---|
-| **C0** | `git init` (autor `inematds <inematds@gmail.com>`); `.gitignore` com `clientes/`, `operacao/alvo.env`, `segredos/`; `CLAUDE.md` do projeto; README com "O processo, do início ao fim"; `novo-longrun.sh` da fase | `git config user.email` → `inematds@gmail.com` · `git check-ignore clientes/x operacao/alvo.env` → os dois | — |
+| **C0** | `git init` (autor `linnoff88-dev <linnoff88-dev@gmail.com>`); `.gitignore` com `clientes/`, `operacao/alvo.env`, `segredos/`; `CLAUDE.md` do projeto; README com "O processo, do início ao fim"; `novo-longrun.sh` da fase | `git config user.email` → `linnoff88-dev@gmail.com` · `git check-ignore clientes/x operacao/alvo.env` → os dois | — |
 | **C1** | **Inventário da VPS, só leitura**: `operacao/inventario.sh` grava contêineres (ID, nome, política de reinício), portas em uso, memória, disco, `nginx -T`, versão do Docker e do compose | `operacao/inventario.sh --resumo` → `memoria_livre>=6G`, `disco_livre>=20G`, `nginx -t ok`, porta do painel livre | memória livre < 6 GB; `nginx -t` já falha antes de mexermos; contêiner de terceiro sem reinício automático (vai para o G2); acesso SSH não autorizado ou pedindo senha |
 | **C2** | Fechar o **contrato**: `esquema.sql`, interface do adaptador, esquema da proposta, catálogo de cenários, `simulador/contrato/*` com URL e data da doc; tag `contrato-v1` | `python3 -m trafego contrato --verificar` → `OK` · `git tag -l contrato-v1` → existe | a doc oficial contradiz algo deste plano de forma que mude o desenho |
 | **C3** | Trilha A: M1 → M2 → M4 → M3, com testes de contrato escritos antes pelo Codex | critérios locais de M1–M4 | 3 ciclos sem avanço; necessidade de mudar o contrato |
@@ -483,12 +483,12 @@ Cada checkpoint tem prova e condição de parada. Não avançar com prova falhan
 | **C12** | **Operação em tempo real por 48 h**, registrada no vigia `continua` | S3 | reinício inesperado; memória crescendo sem parar |
 | **C13** | **Reinício da máquina**, só na janela do G2, com a lista de contêineres conferida antes e depois | S8 | não houver G2: registrar "não validado" e seguir |
 | **C14** | Gerar `VALIDAR-COM-CHAVES.md` e o relatório de validação (o que passou, com a saída de cada comando; o que não foi validado e por quê) | S13, S14 | — |
-| **C15** | **Publicar**: README PT/EN/ES; `PLAYBOOK.md` (skill `playbook-implementacao`); guia em `guia/` (skill `projetos-landing-guia`, 3 idiomas, com revisor); repositório `inematds/agencia-japa`; commit + push; portal (skill `atualiza-portal`); tópico no INEMA.VIBE (skill `postar-telegram`) | `python3 -m trafego auditar-segredos` → `0` · `git ls-files clientes operacao/alvo.env` → vazio · `git log -1 --format=%ae` → `inematds@gmail.com` · o guia responde no GitHub Pages | G4 sem resposta: criar o repositório privado e parar antes de guia, portal e Telegram |
+| **C15** | **Publicar**: README PT/EN/ES; `PLAYBOOK.md` (skill `playbook-implementacao`); guia em `guia/` (skill `projetos-landing-guia`, 3 idiomas, com revisor); repositório `linnoff88-dev/agencia-japa`; commit + push; portal (skill `atualiza-portal`); tópico no ARCKHÉ AI.VIBE (skill `postar-telegram`) | `python3 -m trafego auditar-segredos` → `0` · `git ls-files clientes operacao/alvo.env` → vazio · `git log -1 --format=%ae` → `linnoff88-dev@gmail.com` · o guia responde no GitHub Pages | G4 sem resposta: criar o repositório privado e parar antes de guia, portal e Telegram |
 
 Regras do C15: o guia e o post dizem, na primeira dobra, que o sistema está **validado em simulação** e que as chaves
 reais ainda não entraram; nenhuma promessa de resultado de anúncio. Publicar é commit + push; não consultar nem
-cutucar o Vercel. Card do portal aponta para `https://inematds.github.io/agencia-japa/guia/`. Ler
-`~/projetos/inema-design/DESIGN.md` e `regras/chamada.md` antes do guia e da capa.
+cutucar o Vercel. Card do portal aponta para `https://linnoff88-dev.github.io/arckhe-agencia-japa/guia/`. Ler
+`~/projetos/arckhe-design/DESIGN.md` e `regras/chamada.md` antes do guia e da capa.
 
 ## 12. Depois das chaves: o que falta validar com o real (marco R)
 
@@ -609,12 +609,12 @@ Quem faz: 🧠 sessão com o Nei · ⚙️ script/timer · 🤖 `claude -p` / `c
 - IA só por `claude -p` e `codex exec` na assinatura. Nenhuma API de modelo, nenhum modelo local novo.
 - APIs do Meta e do Google: **nenhuma chamada no marco S**; no marco R, só depois do portão, com serviço e finalidade
   ditos pelo Nei.
-- Imagem pelo Codex `image_gen`; tradução (README e guia em EN/ES) pelo `inema-traduz`; vídeo de anúncio pelas skills
+- Imagem pelo Codex `image_gen`; tradução (README e guia em EN/ES) pelo `arckhe-traduz`; vídeo de anúncio pelas skills
   do `anunciostop`, com autorização por gerador.
-- Publicação = commit + push, autor `inematds <inematds@gmail.com>`; nunca tocar no Vercel.
+- Publicação = commit + push, autor `linnoff88-dev <linnoff88-dev@gmail.com>`; nunca tocar no Vercel.
 - Publicação no Telegram coberta pela exceção permanente; nenhuma exclusão sem aprovação individual.
 - `FALHAS.md` na raiz, uma linha por falha corrigida; `~/projetos/wifi/LIMITES.md` para o que o ambiente barrou.
-- Design INEMA (`~/projetos/inema-design/DESIGN.md`) antes do painel, do relatório, do guia e de qualquer criativo.
+- Design ARCKHÉ AI (`~/projetos/arckhe-design/DESIGN.md`) antes do painel, do relatório, do guia e de qualquer criativo.
 - Versão `vX.XX.YY` em todos os marcadores juntos, com `CHANGELOG.md`.
 - **Três visões**: Roadmap = este plano (existe). Playbook = `PLAYBOOK.md` (C15, **falta**). Kit = o repositório
   funcional (C15, **falta**). Guia em `guia/index.html`, dentro do repositório.

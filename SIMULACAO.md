@@ -8,7 +8,7 @@ O código que decide e executa, porém, é o mesmo que vai falar com as platafor
 
 | O quê | Onde |
 |---|---|
-| Painel na VPS7 | https://japa.inema.club |
+| Painel na VPS7 | https://japa.arckhe |
 | Painel na sua máquina | http://127.0.0.1:8710 (depois do `operacao/demo-local.sh`, seção 4) |
 
 | Usuário | Senha | Pode |
@@ -66,7 +66,7 @@ A senha `simulacao123` é pública de propósito: vale **só na simulação**. C
 ## 4. Rodar a simulação na sua máquina (sem Docker, sem VPS)
 
 ```bash
-git clone https://github.com/inematds/agencia-japa && cd agencia-japa
+git clone https://github.com/linnoff88-dev/arckhe-agencia-japa && cd agencia-japa
 pip install fastapi uvicorn jinja2 python-multipart
 operacao/demo-local.sh            # sobe simulador + núcleo + painel; Ctrl+C para tudo
 # painel: http://127.0.0.1:8710   admin / simulacao123
@@ -146,5 +146,5 @@ Não prova:
 ## 9. Zerar a simulação
 
 - **Na sua máquina:** `operacao/demo-local.sh --zerar`.
-- **Na VPS:** apague `/opt/agencia-japa/{dados,clientes}` e rode `operacao/instalar.sh --primeira` de novo.
+- **Na VPS:** apague `/opt/arckhe-agencia-japa/{dados,clientes}` e rode `operacao/instalar.sh --primeira` de novo.
   Antes, faça o backup (`operacao/backup.sh`).

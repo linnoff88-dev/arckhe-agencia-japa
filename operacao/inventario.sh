@@ -1,10 +1,10 @@
 #!/usr/bin/env bash
 # Inventário SÓ LEITURA da VPS. Roda na VPS como root.
-#   inventario.sh --gravar   grava /opt/agencia-japa/operacao/inventario-base.txt (vizinhos antes de mexer)
+#   inventario.sh --gravar   grava /opt/arckhe-agencia-japa/operacao/inventario-base.txt (vizinhos antes de mexer)
 #   inventario.sh --comparar compara os vizinhos de agora com a base: faltando=0 e reinicios_terceiros=0
 #   inventario.sh --resumo   memória, disco, nginx, porta do painel
 set -uo pipefail
-BASE=/opt/agencia-japa/operacao/inventario-base.txt
+BASE=/opt/arckhe-agencia-japa/operacao/inventario-base.txt
 PORTA_PAINEL=${PORTA_PAINEL:-8710}
 
 vizinhos() {  # contêineres que NÃO são deste projeto: nome|imagem|política|início

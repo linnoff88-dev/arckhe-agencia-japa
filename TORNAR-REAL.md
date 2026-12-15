@@ -117,7 +117,7 @@ $DC exec nucleo python3 -m trafego modo --cliente LOJA-X shadow --por nei --moti
 ## Passo 3 — Ligar o real, só leitura (portões R1 e R2)
 
 1. **Liberar o modo real nesta instalação:**
-   - acrescente `TRAFEGO_PERMITE_REAL=1` no `/opt/agencia-japa/.env`;
+   - acrescente `TRAFEGO_PERMITE_REAL=1` no `/opt/arckhe-agencia-japa/.env`;
    - suba com a sobreposição que dá internet ao núcleo:
    ```bash
    docker compose -p agencia-japa --env-file .env -f operacao/compose.yml -f operacao/compose.real.yml up -d

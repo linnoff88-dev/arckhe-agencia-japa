@@ -1,6 +1,6 @@
-# ANÁLISE — prompt "INEMA Traffic AI" e visão "Agência autônoma"
+# ANÁLISE — prompt "ARCKHÉ AI Traffic AI" e visão "Agência autônoma"
 
-Data: 13/12/2026. Fontes: `PROMPT_INEMA_TRAFFIC_AI.md` (29 seções), `agencia_autonoma_ia.md` (12 seções), os projetos
+Data: 13/12/2026. Fontes: `PROMPT_ARCKHE_TRAFFIC_AI.md` (29 seções), `agencia_autonoma_ia.md` (12 seções), os projetos
 locais citados na seção 6 e a documentação oficial de Meta e Google consultada hoje (seção 7). Nada foi implementado.
 
 ## 0. Atualização de 13/12/2026: ordem do Nei
@@ -39,7 +39,7 @@ dentro; token de bot do Telegram para aprovação (opcional agora).
    máquina). O prompt reconhece isso no fim, mas não ordena o trabalho em volta desses portões.
 4. O enunciado do caminho crítico **está defasado**: o "developer token" do Google foi extinto em 09/09/2026, e o Meta
    tem servidor MCP oficial desde 29/04/2026. A pergunta que decide o prazo é outra: **de quem é a conta do piloto**.
-5. Nada no ecossistema INEMA tocou uma conta de anúncios de verdade até hoje (`meta-mcp` só rodou em mock; o
+5. Nada no ecossistema ARCKHÉ AI tocou uma conta de anúncios de verdade até hoje (`meta-mcp` só rodou em mock; o
    `meta-ads-com-freio` declara isso no `LIMITES.md`). O primeiro passo real é uma leitura, feita com o Nei.
 6. Recomendação original: cortar para **um cliente, só Meta, leitura + shadow, depois 4 verbos de escrita com
    aprovação**, e o resto por gatilho. Com a ordem de 13/12 (seção 0), a entrega passa a ser o sistema inteiro
@@ -88,7 +88,7 @@ Nenhum critério está no formato `comando → saída esperada`, e nenhum tem tr
 
 ### 3.3 Ambiguidades
 
-- **Quem é o cliente?** O próprio INEMA anunciando, ou um terceiro? Muda tudo (seção 7).
+- **Quem é o cliente?** O próprio ARCKHÉ AI anunciando, ou um terceiro? Muda tudo (seção 7).
 - **Quem paga a mídia?** Cartão do cliente na conta do cliente, ou a agência intermedia o gasto? O segundo caso cria
   risco fiscal e de inadimplência que o prompt não menciona.
 - **"VPS"**: nenhuma indicada. A máquina atual é local (arm64, 20 núcleos, 118 GB) e teve quedas por memória em novembro.
@@ -188,7 +188,7 @@ Nenhum critério está no formato `comando → saída esperada`, e nenhum tem tr
 7. **Canal de aprovação**: bot de Telegram dedicado ou o inemaccbot; quem pode aprovar; validade.
 8. **Critério de saída do shadow**: dias, número de decisões, o que conta como decisão prejudicial.
 9. **Definição de incidente** que rebaixa a autonomia e quem promove de volta.
-10. **Destino do produto**: uso interno do INEMA, serviço para terceiros, ou kit aberto. Define repositório privado ou
+10. **Destino do produto**: uso interno do ARCKHÉ AI, serviço para terceiros, ou kit aberto. Define repositório privado ou
     público, contrato e LGPD.
 11. **Política de criativos**: quem aprova, o que é proibido prometer, de onde vêm imagem e depoimento reais.
 12. **O que o cliente vê e o que ele pode mandar parar**.
@@ -240,10 +240,10 @@ Consultado em 13/12/2026. Onde não achei número oficial, está dito.
   `ads_mcp_management`). As ferramentas são liberadas aos poucos, conta por conta.
 - **Prazo do App Review**: não achei prazo oficial. O `meta-mcp/PLAN.md` usa "30–90 dias, iterativo", que é estimativa
   interna de maio/2026, não dado da Meta.
-- **Não confirmado**: se uma conta de cliente compartilhada como parceiro com o Business do INEMA, acessada por usuário
+- **Não confirmado**: se uma conta de cliente compartilhada como parceiro com o Business do ARCKHÉ AI, acessada por usuário
   do sistema desse Business, conta como "conta de outras pessoas". Testa-se em minutos na sonda de leitura (portão R1, item V7 do plano).
 
-Consequência: **conta própria do INEMA → a permissão dispensa App Review** e a leitura do shadow começa em horas.
+Consequência: **conta própria do ARCKHÉ AI → a permissão dispensa App Review** e a leitura do shadow começa em horas.
 Isso **não** vale para o nível da API: o app nasce em acesso limitado ("só para desenvolvimento", não adequado a
 anúncios ao vivo) e o acesso completo vem por App Review. Ou seja, mesmo com conta própria há uma revisão do Meta
 antes de operar em AL4; ela só não bloqueia o shadow. **Cliente terceiro → além disso, acesso avançado por App Review
@@ -279,7 +279,7 @@ paralelo, mesmo com Google fora do MVP.
 
 ## 8. Onde os dois arquivos divergem e onde se completam
 
-| Tema | `PROMPT_INEMA_TRAFFIC_AI.md` | `agencia_autonoma_ia.md` | Leitura |
+| Tema | `PROMPT_ARCKHE_TRAFFIC_AI.md` | `agencia_autonoma_ia.md` | Leitura |
 |---|---|---|---|
 | Escopo | Só tráfego pago (Meta + Google), ponta a ponta. | Agência inteira: 8 departamentos, incluindo comercial, CRM, redes, e-mail. | O segundo é a visão; o primeiro é um departamento dela. Começar pelo primeiro e, dentro dele, por uma fatia. |
 | Ponto de partida | "Construir do zero"; código, API real, VPS. | Clonar 3 repositórios de skills, inventariar, adaptar. "70–85% da camada de conhecimento é reaproveitável." | **Divergem.** O segundo investe em conhecimento; o primeiro, em execução. Para dinheiro, vale o primeiro: skill de marketing não controla gasto. |
@@ -287,7 +287,7 @@ paralelo, mesmo com Google fora do MVP.
 | Definição de AL | AL3 construir, AL4 aprovar, AL5 operar. | AL1 a AL5, com a mesma lógica. | Compatíveis; o segundo dá a escala inteira. |
 | Agentes | "Não construir uma coleção de agentes que falam sobre marketing." | "Dezenas de agentes em arquivos não equivalem a trabalhadores autônomos." | **Concordam**, e é a frase mais importante dos dois. |
 | Piloto | "Cliente experimental e orçamento reduzido"; simulação nunca vale como integração. | "Piloto de ponta a ponta com cliente de teste, dados autorizados e publicação simulada." | Completam-se se o simulado vier rotulado. O piloto real é leitura real + shadow. |
-| Infraestrutura INEMA | "Avaliar EngineBridge, Vigia, filas…" | "Reutilizar EngineBridge, Vigia, filas, CONTINUAR.md, aprovação pelo Telegram." | Concordam, e os dois superestimam o que está pronto (seção 6). |
+| Infraestrutura ARCKHÉ AI | "Avaliar EngineBridge, Vigia, filas…" | "Reutilizar EngineBridge, Vigia, filas, CONTINUAR.md, aprovação pelo Telegram." | Concordam, e os dois superestimam o que está pronto (seção 6). |
 | Prazo | Não dá prazo; 8 fases. | Protótipo em 2–5 dias; "operação comercial robusta" em 20–40 dias. | 20–40 dias é plausível só para **um cliente, só Meta**. Para o escopo do prompt, não. |
 | Negócio | Ausente: sem preço, contrato, quem paga a mídia. | Serviço recorrente; 6 verticais (Imob, Legal, Contábil, Seguros, Commerce, Marketing). | O segundo completa o primeiro, mas as verticais escolhidas são justamente as de publicidade regulada. |
 | Custos | "Custos de IA" no painel. | "Custo marginal baixo não comprova o custo total"; lista assinaturas, hospedagem, revisão, mídia. | O segundo é mais honesto. Falta em ambos o custo do tempo do Nei como aprovador. |
@@ -298,7 +298,7 @@ paralelo, mesmo com Google fora do MVP.
 
 **Bloqueiam a entrada das chaves de leitura (portão R1 do plano; antes da ordem de 13/12 bloqueavam o começo):**
 
-1. **Quem é o cliente piloto?** O próprio INEMA (conta sua) ou um terceiro? "Japa" é esse cliente?
+1. **Quem é o cliente piloto?** O próprio ARCKHÉ AI (conta sua) ou um terceiro? "Japa" é esse cliente?
 2. **A conta de anúncios Meta do piloto**: de quem é o Business Manager, já tem campanha no ar, quanto gasta por dia
    hoje, pixel e página estão ligados?
 3. **Quem paga a mídia?** Meio de pagamento do cliente na conta do cliente (recomendado), ou a agência intermedia?
@@ -319,12 +319,12 @@ paralelo, mesmo com Google fora do MVP.
     para ativar o acesso por HTTPS; sem ele o painel fica por túnel SSH.
 11a. **Janela para reiniciar a VPS6** (portão G2): o teste de reinício derruba por minutos os 9 contêineres dos outros
     projetos. Você autoriza, em que horário, ou dispensa esse teste?
-11b. **Repositório público** (portão G4): `inematds/agencia-japa` pode ser público com `ANALISE.md` e `PLANO.md`
+11b. **Repositório público** (portão G4): `linnoff88-dev/agencia-japa` pode ser público com `ANALISE.md` e `PLANO.md`
     dentro, ou esses dois ficam fora?
 
 **Definem o rumo (podem esperar o shadow):**
 
-12. **Para quem é isso?** Uso interno, serviço para terceiros, ou kit aberto no INEMA.CLUB? Repositório privado ou público?
+12. **Para quem é isso?** Uso interno, serviço para terceiros, ou kit aberto no ARCKHÉ AI? Repositório privado ou público?
 13. **Google Ads**: existe conta gerente (MCC) e projeto no Google Cloud? Posso deixar o pedido de Explorer preparado
     para você enviar?
 14. **Assinatura como motor de serviço para cliente pagante**: você aceita o risco de cota e de termos de uso, ou a
